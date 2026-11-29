@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log a Book · Imperial Academy Reading Challenge</title>
+<meta name="description" content="Imperial Academy December Reading Challenge: Around the World. Grades 7–12 read classic travel books and compete class vs. class.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="log">
+<main class="wrap narrow" id="main">
+<ol class="stepper" id="stepper">
+  <li data-s="who">Who's reading</li>
+  <li data-s="book">Choose a book</li>
+  <li data-s="quiz">Quick quiz</li>
+  <li data-s="done">Points!</li>
+</ol>
+
+<section class="card" id="s-who">
+  <h2>Who's reading?</h2>
+  <div class="form-stack">
+    <div>
+      <label class="field" for="namePickInput">Your name</label>
+      <div id="namePick"></div>
+    </div>
+    <div>
+      <label class="field">Your grade</label>
+      <p class="field-hint">Your points count toward this grade's team.</p>
+      <div id="gradePick"></div>
+    </div>
+    <button class="btn primary lg block" id="toBook" disabled>Next: choose your book →</button>
+  </div>
+</section>
+
+<section id="s-book" class="hidden">
+  <div class="section-head">
+    <div><h2 style="margin:0">Which book did you finish?</h2><p class="muted" id="whoLine" style="margin:4px 0 0"></p></div>
+    <button class="btn ghost sm" id="backWho">← Not you?</button>
+  </div>
+  <div class="toolbar">
+    <div class="tabs" id="logTabs"><button class="tab on" data-tab="core">Core books</button><button class="tab" data-tab="bonus">Bonus shelf</button></div>
+    <input class="input" id="bookSearch" type="search" placeholder="Search…" aria-label="Search books">
+  </div>
+  <div class="book-grid" id="bookGrid"></div>
+</section>
+
+<section id="s-quiz" class="hidden"><div class="card quiz-card" id="quizCard"></div></section>
+<section id="s-done" class="hidden"><div class="card result" id="resultCard"></div></section>
+</main>
+<script type="module" src="js/pages/log.js"></script>
+</body>
+</html>

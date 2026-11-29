@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookshelf · Imperial Academy Reading Challenge</title>
+<meta name="description" content="Imperial Academy December Reading Challenge: Around the World. Grades 7–12 read classic travel books and compete class vs. class.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="books">
+<main class="wrap" id="main">
+<section class="section">
+  <span class="eyebrow">The bookshelf</span>
+  <h1>Every book in the challenge</h1>
+  <p class="lead">Core books unlock on their drop date and are free to read online. Finish the core list? Dive into the bonus shelf.</p>
+  <div class="tabs" role="tablist" id="shelfTabs">
+    <button class="tab on" data-tab="core" role="tab">Core schedule · <span id="coreCount"></span></button>
+    <button class="tab" data-tab="bonus" role="tab">Bonus shelf · <span id="bonusCount"></span></button>
+  </div>
+</section>
+<section id="coreShelf"></section>
+<section id="bonusShelf" class="hidden section">
+  <div class="toolbar">
+    <input class="input" id="bonusSearch" type="search" placeholder="Search title or author…" aria-label="Search bonus books">
+    <select id="bonusLevel" aria-label="Filter by level"><option value="">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
+    <label class="check"><input type="checkbox" id="bonusFree"> Free online only</label>
+  </div>
+  <div class="book-grid" id="bonusGrid"></div>
+</section>
+<section class="section card">
+  <h3>Before you read</h3>
+  <ul class="rules">
+    <li>Many 1800s and early 1900s writers (Twain, Roosevelt, Dana, Bird and others) include views of other cultures that read as dated today.</li>
+    <li>The polar books (<em>The Worst Journey in the World</em>, <em>The South Pole</em>, <em>The Home of the Blizzard</em>) include deaths and the killing of sled dogs.</li>
+    <li><em>Things That Matter</em>: Chapter 3 contains inappropriate language.</li>
+  </ul>
+</section>
+</main>
+<script type="module" src="js/pages/books.js"></script>
+</body>
+</html>

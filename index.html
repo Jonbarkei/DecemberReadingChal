@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Imperial Academy Reading Challenge</title>
+<meta name="description" content="Imperial Academy December Reading Challenge: Around the World. Grades 7–12 read classic travel books and compete class vs. class.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<main class="wrap" id="main">
+<section class="hero">
+  <div>
+    <span class="eyebrow">Imperial Academy · Grades 7–12 · December 1–31</span>
+    <h1>Read your way <em>around the world</em>.</h1>
+    <p class="lead">A new pair of classic travel books drops every 3 days. Finish a book, pass a quick 3-question quiz, and earn points for you and your grade in the Imperial Academy reading challenge.</p>
+    <div class="hero-cta">
+      <a class="btn primary lg" href="log.html">📖 Log a book</a>
+      <a class="btn ghost lg" href="books.html">Browse the bookshelf</a>
+    </div>
+  </div>
+  <div class="card drop-card" id="nextDrop"></div>
+</section>
+
+<section class="section">
+  <h2>How it works</h2>
+  <div class="step-cards">
+    <div class="card step-card"><span class="step-num">1</span><div><h3>Pick a book</h3><p class="muted">Every core book is free on Project Gutenberg. Each drop has a lighter and a heavier read.</p></div></div>
+    <div class="card step-card"><span class="step-num">2</span><div><h3>Read it</h3><p class="muted">The faster you finish after a book drops, the bigger your points multiplier.</p></div></div>
+    <div class="card step-card"><span class="step-num">3</span><div><h3>Pass the quiz</h3><p class="muted">Answer 3 random questions about the book. Get 2 right and the points are yours.</p></div></div>
+    <div class="card step-card"><span class="step-num">4</span><div><h3>Climb the board</h3><p class="muted">Your points count for you and for your grade. Grades are ranked by average points per student.</p></div></div>
+  </div>
+</section>
+
+<section class="section grid-2">
+  <div class="card">
+    <h2>Scoring</h2>
+    <p><strong>Base points</strong> reward length first, then difficulty: 1 point per 5,000 words (or per 18 pages for bonus books), plus <strong>+4</strong> for Medium and <strong>+8</strong> for Hard.</p>
+    <h3>Speed multiplier (core books)</h3>
+    <table class="mult-table" id="multTable"></table>
+    <p class="muted small">Your multiplier is locked in when you start the quiz. Bonus-shelf books always score 1x. You earn each book once.</p>
+  </div>
+  <div class="card">
+    <div class="section-head"><h2>Class standings</h2><a href="leaderboard.html" class="btn ghost sm">Full leaderboard →</a></div>
+    <div id="miniBoard"></div>
+  </div>
+</section>
+</main>
+<script type="module" src="js/pages/index.js"></script>
+</body>
+</html>
